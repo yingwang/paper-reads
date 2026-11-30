@@ -104,6 +104,7 @@ plugins:
 nav:
   - 中文:
     - 最新: index.md
+    - 2026-11-30 — EponaX 世界动作模型上车：压缩环视、对齐导航、逐层循环条件规划: papers/2026-11-30-eponax-world-action-model-real-world-recipes.md
     - 2026-11-29 — Solve Vision with Code 写程序渲染答案视频，编程智能体胜过视频模型: papers/2026-11-29-solve-vision-with-code-coding-agents-visual-reasoners.md
     - 2026-11-28 — Stable GDN-2 用对称擦除稳住线性注意力的循环状态: papers/2026-11-28-stable-gated-deltanet-2-recurrent-state-instability.md
     - 2026-11-27 — OS-Omni 跨六个平台考电脑操作智能体: papers/2026-11-27-os-omni-cross-platform-computer-using-agents.md
