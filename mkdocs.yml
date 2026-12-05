@@ -104,6 +104,7 @@ plugins:
 nav:
   - 中文:
     - 最新: index.md
+    - 2026-12-05 — SS-E 定位耗时：真实录屏基准、逐题专家用时与 H-GATE 效率指标: papers/2026-12-05-time-to-ground-gui-grounding-human-efficiency.md
     - 2026-12-04 — SWM2 首尔世界模型 2：智能体规划、模拟草稿与街面到高空的真实城市模拟: papers/2026-12-04-seoul-world-model-2-agentic-city-simulation-ground-to-sky.md
     - 2026-12-03 — Beers 预训练视觉语言模型直接画像素：瓶颈门控细节残差与渐进联合训练: papers/2026-12-03-beers-pixel-space-generation-pretrained-vlm.md
     - 2026-12-02 — Freehand 苦涩的教训来到智能体运行框架：一个 shell、可编辑记忆与计量表: papers/2026-12-02-freehand-bitter-lesson-agent-harnesses.md
