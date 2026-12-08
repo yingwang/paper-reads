@@ -104,6 +104,7 @@ plugins:
 nav:
   - 中文:
     - 最新: index.md
+    - 2026-12-08 — Vidu S3 实时交互、编辑与代码驱动的游戏：千亿参数 MoE 主干、会中途改变的数字人与智能体编写的游戏: papers/2026-12-08-vidu-s3-real-time-interaction-editing-code-driven-gaming.md
     - 2026-12-07 — CodeV 用智能体编程驯服视频生成：白模代理视频与跨精细度渲染器，让导演式约束落到画面: papers/2026-12-07-codev-video-generation-agentic-coding.md
     - 2026-12-06 — PuzzleMixEscape 三维密室逃脱基准：会解题却看不出自己失败，与选择性记忆 CoordMem: papers/2026-12-06-puzzlemixescape-mllm-3d-escape-room-benchmark.md
     - 2026-12-05 — SS-E 定位耗时：真实录屏基准、逐题专家用时与 H-GATE 效率指标: papers/2026-12-05-time-to-ground-gui-grounding-human-efficiency.md
