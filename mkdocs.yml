@@ -104,6 +104,7 @@ plugins:
 nav:
   - 中文:
     - 最新: index.md
+    - 2026-12-10 — PsyPhys-Bench：视觉语言模型能否从人脸读出心理与生理状态？: papers/2026-12-10-psyphys-bench-vlm-physiological-states-faces.md
     - 2026-12-09 — ZGCM-1.5-27B：后训练中「刷榜」的收益与边界，一次完全开源的研究: papers/2026-12-09-zgcm-1-5-27b-benchmaxxing-post-training.md
     - 2026-12-08 — Vidu S3 实时交互、编辑与代码驱动的游戏：千亿参数 MoE 主干、会中途改变的数字人与智能体编写的游戏: papers/2026-12-08-vidu-s3-real-time-interaction-editing-code-driven-gaming.md
     - 2026-12-07 — CodeV 用智能体编程驯服视频生成：白模代理视频与跨精细度渲染器，让导演式约束落到画面: papers/2026-12-07-codev-video-generation-agentic-coding.md
