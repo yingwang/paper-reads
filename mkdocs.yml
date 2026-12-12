@@ -104,6 +104,7 @@ plugins:
 nav:
   - 中文:
     - 最新: index.md
+    - 2026-12-12 — 3D Coding：把三维内容写成可执行程序的综述，统一八类表示并提出反事实可编辑性协议: papers/2026-12-12-3d-coding-executable-programs-survey.md
     - 2026-12-11 — 理解与驾驭大型基础模型中的潜在知识（综述）：按内容、载体、操作与证据厘清每类证据能证明什么: papers/2026-12-11-latent-knowledge-large-foundation-models-survey.md
     - 2026-12-10 — PsyPhys-Bench：视觉语言模型能否从人脸读出心理与生理状态？: papers/2026-12-10-psyphys-bench-vlm-physiological-states-faces.md
     - 2026-12-09 — ZGCM-1.5-27B：后训练中「刷榜」的收益与边界，一次完全开源的研究: papers/2026-12-09-zgcm-1-5-27b-benchmaxxing-post-training.md
