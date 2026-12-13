@@ -104,6 +104,7 @@ plugins:
 nav:
   - 中文:
     - 最新: index.md
+    - 2026-12-13 — Object Anchor 以实例为中心的生成式视频渲染：给每个物体一个固定锚点的 InstRoPE 位置编码与 HyperScene 室内场景数据集: papers/2026-12-13-object-anchor-instance-centric-generative-video-rendering.md
     - 2026-12-12 — 3D Coding：把三维内容写成可执行程序的综述，统一八类表示并提出反事实可编辑性协议: papers/2026-12-12-3d-coding-executable-programs-survey.md
     - 2026-12-11 — 理解与驾驭大型基础模型中的潜在知识（综述）：按内容、载体、操作与证据厘清每类证据能证明什么: papers/2026-12-11-latent-knowledge-large-foundation-models-survey.md
     - 2026-12-10 — PsyPhys-Bench：视觉语言模型能否从人脸读出心理与生理状态？: papers/2026-12-10-psyphys-bench-vlm-physiological-states-faces.md
