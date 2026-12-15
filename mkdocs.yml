@@ -104,6 +104,7 @@ plugins:
 nav:
   - 中文:
     - 最新: index.md
+    - 2026-12-15 — OpenPhysics-Bench 在物理学前沿度量自主 AI 研究：50 个可程序验证的物理开放问题，智能体推进其中 30 个并产出 35 个新结果: papers/2026-12-15-openphysics-bench-autonomous-ai-research-physics.md
     - 2026-12-14 — LingSante-3.1-flash 推进医学智能的前沿：560B 开放权重医学 MoE，分科强化学习加 E-MOPD 多教师在策略蒸馏: papers/2026-12-14-lingsante-3-1-flash-frontier-medical-intelligence.md
     - 2026-12-13 — Object Anchor 以实例为中心的生成式视频渲染：给每个物体一个固定锚点的 InstRoPE 位置编码与 HyperScene 室内场景数据集: papers/2026-12-13-object-anchor-instance-centric-generative-video-rendering.md
     - 2026-12-12 — 3D Coding：把三维内容写成可执行程序的综述，统一八类表示并提出反事实可编辑性协议: papers/2026-12-12-3d-coding-executable-programs-survey.md
