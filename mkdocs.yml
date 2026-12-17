@@ -104,6 +104,7 @@ plugins:
 nav:
   - 中文:
     - 最新: index.md
+    - 2026-12-17 — 此刻什么最重要？拆解多轮人机交互中的注意力错位：以用户下一句回指的行界定焦点，主流大模型首位命中不足一半: papers/2026-12-17-what-matters-right-now-attention-misalignment.md
     - 2026-12-16 — 360°-JEPA 全景视觉只需隐空间预测：沿物理光线预测正立教师的隐表征，1.5 GPU 小时让平面 ViT 不怕相机倾斜: papers/2026-12-16-360-jepa-latent-prediction-panoramic-encoders.md
     - 2026-12-15 — OpenPhysics-Bench 在物理学前沿度量自主 AI 研究：50 个可程序验证的物理开放问题，智能体推进其中 30 个并产出 35 个新结果: papers/2026-12-15-openphysics-bench-autonomous-ai-research-physics.md
     - 2026-12-14 — LingSante-3.1-flash 推进医学智能的前沿：560B 开放权重医学 MoE，分科强化学习加 E-MOPD 多教师在策略蒸馏: papers/2026-12-14-lingsante-3-1-flash-frontier-medical-intelligence.md
