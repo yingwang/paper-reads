@@ -104,6 +104,7 @@ plugins:
 nav:
   - 中文:
     - 最新: index.md
+    - 2026-12-19 — AASIST4 大规模语音深度伪造检测研究：W2V-BERT 2.0 前端加 42 个语料训练，15 个基准合并 EER 4.05%，前端与数据覆盖决定泛化: papers/2026-12-19-aasist4-speech-deepfake-detection-at-scale.md
     - 2026-12-18 — WorldAtlas 通往世界智能的统一大规模世界生成基准：同一下一状态协议同台评测 44 个模型，画面逼真远不等于世界一致: papers/2026-12-18-worldatlas-unified-benchmark-world-generation.md
     - 2026-12-17 — 此刻什么最重要？拆解多轮人机交互中的注意力错位：以用户下一句回指的行界定焦点，主流大模型首位命中不足一半: papers/2026-12-17-what-matters-right-now-attention-misalignment.md
     - 2026-12-16 — 360°-JEPA 全景视觉只需隐空间预测：沿物理光线预测正立教师的隐表征，1.5 GPU 小时让平面 ViT 不怕相机倾斜: papers/2026-12-16-360-jepa-latent-prediction-panoramic-encoders.md
