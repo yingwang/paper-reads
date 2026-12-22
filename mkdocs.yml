@@ -104,6 +104,7 @@ plugins:
 nav:
   - 中文:
     - 最新: index.md
+    - 2026-12-22 — SMAT 自我管理的智能体团队：每个成员都能招人、暂停、退休并修订共享看板，ProgramBench 最难五题上以低 35.1% 的成本平均超过 Union@16 达 8.36 个百分点，三小时从零写出 SMT 求解器: papers/2026-12-22-smat-self-managing-agent-teams-collective-intelligence.md
     - 2026-12-21 — RTE 递归任务演化：用学习者自己的尝试轨迹决定下一批终端任务考什么、从哪开始，5.8k 条轨迹让 Qwen3.5-27B 在 Terminal-Bench 2.1 上 pass@1 从 42.70% 升到 62.64%: papers/2026-12-21-recursive-task-evolution-learner-guided-terminal-agents.md
     - 2026-12-20 — ARC-AGI-3D 三维环境中从抽象目标出发的任务执行基准：成对标准与抽象指令，最强智能体独立成功 45.8%，人类 88.1%，突发事件几乎全败: papers/2026-12-20-arc-agi-3d-abstract-goals-3d-benchmark.md
     - 2026-12-19 — AASIST4 大规模语音深度伪造检测研究：W2V-BERT 2.0 前端加 42 个语料训练，15 个基准合并 EER 4.05%，前端与数据覆盖决定泛化: papers/2026-12-19-aasist4-speech-deepfake-detection-at-scale.md
