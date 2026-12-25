@@ -104,6 +104,7 @@ plugins:
 nav:
   - 中文:
     - 最新: index.md
+    - 2026-12-25 — ReSink 混合架构的注意力汇聚点修复：淘汰旧 KV 却保留循环状态会引发复读，让接缝处首个 token 从零状态起算即可修复，免训练且不占 KV 槽位，但恢复的主要是流畅而非记忆: papers/2026-12-25-resink-recurrent-state-attention-sinks-hybrid-llm.md
     - 2026-12-24 — MemoraX W1 专职记忆写入器：把对话写成记忆单独训成 9B 模型，先记全再写短，存储省 52.1% 而离线问答只降 3.13 分，八个公开基准最高分均出自其质量版或效率版: papers/2026-12-24-memorax-w1-dedicated-memory-writers-long-term-agents.md
     - 2026-12-23 — WorkX 端云协同桌面智能体：按难度逐轮在端侧与云端模型间路由，云端 token 降 42.61%、估算费用降 38.05%，综合分由 95.53 降到 86.44: papers/2026-12-23-workx-privacy-first-cost-efficient-ai-assistant.md
     - 2026-12-22 — SMAT 自我管理的智能体团队：每个成员都能招人、暂停、退休并修订共享看板，ProgramBench 最难五题上以低 35.1% 的成本平均超过 Union@16 达 8.36 个百分点，三小时从零写出 SMT 求解器: papers/2026-12-22-smat-self-managing-agent-teams-collective-intelligence.md
