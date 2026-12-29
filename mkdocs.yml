@@ -104,6 +104,7 @@ plugins:
 nav:
   - 中文:
     - 最新: index.md
+    - 2026-12-29 — TerraWeld 用不完美的生成视图搭建持久三维世界：先按图块对齐深度，再逐位置用修复后的画面更新高斯，50 个场景 PSNR 21.04、LPIPS 0.2674 均居首位，但连续更新在定量指标上不及轮流更新，7.11 分钟的速度依靠八块 GPU: papers/2026-12-29-terraweld-persistent-3d-worlds-imperfect-generated-views.md
     - 2026-12-28 — Uspace 流式空间推理与三维重建合一：同一个多模态大模型逐帧输出深度与位姿并回答问题，Co3Dv2 位姿 75.8 与 CUT3R 相当，VSI-Bench 74.2，几何监督使 VSI-Bench 升 8.1 而 OST-Bench 只升 2.3: papers/2026-12-28-uspace-native-mllm-streaming-spatial-reasoning-reconstruction.md
     - 2026-12-27 — RSIBench 智能体改写自己的外壳：七个模型各改五轮，未见任务总分升 0.55 至 8.33 个百分点，但训练得分上升不保证未见任务上升，跨领域迁移与有效模块都因模型而异，且每格只搜索一次: papers/2026-12-27-rsibench-agents-improve-own-harnesses.md
     - 2026-12-26 — 3DGameAgentBench 需求不断变化时的编程智能体评测：65 个多轮网页 3D 游戏、25 套配置，末轮测试全部通过的 53 个版本里 25 个违反更早的需求，抽查重放显示多为从未做成而非后来改坏: papers/2026-12-26-3dgameagentbench-coding-agents-changing-requirements.md
