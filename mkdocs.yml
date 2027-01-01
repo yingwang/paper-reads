@@ -104,6 +104,7 @@ plugins:
 nav:
   - 中文:
     - 最新: index.md
+    - 2027-01-01 — DreamOne 让统一世界动作模型只凭想象出的视频自我改进：为新任务生成视频、由同一模型自评筛选，只加视频损失微调，Cosmos3-Nano 在 LIBERO-OOD 上两轮由 5.0% 升至 38.3%，真机未见任务由 29.1% 升至 69.1%，但视频质量仍是瓶颈，换成实际执行的成功视频可达 51.1%: papers/2027-01-01-dreamone-video-only-dreaming-self-improving-world-action-models.md
     - 2026-12-31 — WoRV-0 用仿真示范教小模型记忆与推理：9B 模型以文本直接控制机器人，RoboMME 93.1% 与零样本的 GPT-6 Astra 相当，LIBERO-PRO 71.5% 高于三倍参数量的 PEAR，机器人训练仅 401 GPU 小时，但推理与操作结合只有 17.7 分，且论文未给消融: papers/2026-12-31-worv-0-native-robot-control-memory-reasoning.md
     - 2026-12-30 — 智能体直接改写模型权重：四个编辑者 48 次会话，规则遵守率随三代 GPT 从 12.6% 升至 95.6%，故障恢复从 18.8% 升至 78.2%，只改结束符一行可留住 96.6% 的新答对题目，但总准确率仍低于回滚，推理增强缺少可靠证据: papers/2026-12-30-when-agents-can-rewrite-model-weights.md
     - 2026-12-29 — TerraWeld 用不完美的生成视图搭建持久三维世界：先按图块对齐深度，再逐位置用修复后的画面更新高斯，50 个场景 PSNR 21.04、LPIPS 0.2674 均居首位，但连续更新在定量指标上不及轮流更新，7.11 分钟的速度依靠八块 GPU: papers/2026-12-29-terraweld-persistent-3d-worlds-imperfect-generated-views.md
