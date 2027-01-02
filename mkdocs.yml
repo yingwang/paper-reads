@@ -104,6 +104,7 @@ plugins:
 nav:
   - 中文:
     - 最新: index.md
+    - 2027-01-02 — MetaEnv 让环境适应智能体：用通用原则与检索到的相近经验为每个环境编写接口适配器，不改模型与应用，八项基准均分由 51.23 升至 64.75，比最强对照高 15.3%，但去掉星际争霸 II 后只高 7.9%，换成 Claude Haiku 5.5 后有两项不及对照，且迁移只在同一基准内检验: papers/2027-01-02-metaenv-learning-to-build-agent-native-world.md
     - 2027-01-01 — DreamOne 让统一世界动作模型只凭想象出的视频自我改进：为新任务生成视频、由同一模型自评筛选，只加视频损失微调，Cosmos3-Nano 在 LIBERO-OOD 上两轮由 5.0% 升至 38.3%，真机未见任务由 29.1% 升至 69.1%，但视频质量仍是瓶颈，换成实际执行的成功视频可达 51.1%: papers/2027-01-01-dreamone-video-only-dreaming-self-improving-world-action-models.md
     - 2026-12-31 — WoRV-0 用仿真示范教小模型记忆与推理：9B 模型以文本直接控制机器人，RoboMME 93.1% 与零样本的 GPT-6 Astra 相当，LIBERO-PRO 71.5% 高于三倍参数量的 PEAR，机器人训练仅 401 GPU 小时，但推理与操作结合只有 17.7 分，且论文未给消融: papers/2026-12-31-worv-0-native-robot-control-memory-reasoning.md
     - 2026-12-30 — 智能体直接改写模型权重：四个编辑者 48 次会话，规则遵守率随三代 GPT 从 12.6% 升至 95.6%，故障恢复从 18.8% 升至 78.2%，只改结束符一行可留住 96.6% 的新答对题目，但总准确率仍低于回滚，推理增强缺少可靠证据: papers/2026-12-30-when-agents-can-rewrite-model-weights.md
